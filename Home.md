@@ -1,3 +1,3 @@
 # Welcome to the Portfolio
 
-Here you can view all completed projects.
+Here you can view all the completed videos. Projects are listed under channel names which are sorted alphabetically. TXT files will download automatically when clicking them. View the video link to make sure you are viewing the proper file example. Note: these are not the official SRT files. They will not work for uploading to your videos. They are meant for example only. All official SRT files are sent to clients directly.
